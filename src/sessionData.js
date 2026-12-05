@@ -100,6 +100,6 @@ export default {
   // ── 最後の一言 ──────────────────────────
   closing: {
     image: "/session/cat-apply.png",
-    say: "気軽にどうぞ♪",
+    say: "現在お休み中です",
   },
 };
